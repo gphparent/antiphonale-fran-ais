@@ -1,0 +1,56 @@
+% !TEX program = LuaLaTeX+se
+% !TEX  encoding = UTF-8
+
+\documentclass[Antiphonaire_français.tex]{subfiles}
+\usepackage[firstpageonly]{draftwatermark}
+\SetWatermarkText{ÉBAUCHE}
+\SetWatermarkColor[gray]{0.9} % couleur (0=opaque, 1=blanc)
+
+
+
+
+\begin{document}
+
+
+
+\pagestyle{empty}
+
+\begin{center}
+\vspace*{1.5cm}
+
+
+% Petite croix décorative
+\begin{tikzpicture}
+  \draw[line width=0.4pt] (0,0) -- (0,1);
+  \draw[line width=0.4pt] (-0.4,0.5) -- (0.4,0.5);
+\end{tikzpicture}
+
+\vspace{1cm}
+
+{\large\scshape Office divin}\\[0.4cm]
+
+{\LARGE\bfseries Psaumes}\\[0.25cm]
+{\Large\bfseries du dimanche}\\[0.8cm]
+
+\rule{4cm}{0.4pt}\\[0.4cm]
+{\small\itshape Selon la tradition bénédictine}\\[1.5cm]
+
+{\large\scshape Mission catholique orthodoxe}\\[0.15cm]
+{\large\scshape du Canada français}\\[2.5cm]
+
+\vfill
+
+{\small Saint-Jérôme \quad–\quad \textsc{a.d.} 2026}
+
+\end{center}
+\clearpage
+\thispagestyle{empty}
+\null
+%\clearpage
+
+\psaume{109}{}
+\psaume{110}{}
+\psaume{111}{}
+\psaume{112}{}
+
+\end{document}

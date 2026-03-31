@@ -1,0 +1,14 @@
+return {
+ ["line_heights"]={
+ },
+ ["last_syllables"]={
+ },
+ ["saved_lengths"]={
+ },
+ ["saved_newline_before_euouae"]={
+ },
+ ["state_hashes"]={
+ },
+ ["first_alterations"]={
+ },
+}

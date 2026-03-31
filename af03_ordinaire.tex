@@ -1,0 +1,37 @@
+% !TEX program = LuaLaTeX+se
+% !TEX  encoding = UTF-8
+
+\documentclass[Antiphonaire_français.tex]{subfiles}
+
+
+\ifcsname preamble@file\endcsname
+  \setcounter{page}{\getpagerefnumber{M-af03_ordinaire}}
+\fi
+
+\begin{document}
+\feast{OR}{Commencement de l’ordinaire\\de l'Office divin\\disposé selon la règle de Notre Bienheureux Père saint Benoît}{Ordinaire}{Ordinaire}{1}{}{}{}{}{}{}
+\addcontentsline{toc}{part}{Ordinaire de l'office divin}
+\addcontentsline{toc}{chapter}{Durant la semaine à Prime}
+\office{F2P}
+\office{F3P}
+\office{F4P}
+\office{F5P}
+\office{F6P}
+\office{SaP}
+\addcontentsline{toc}{chapter}{Dimanche aux Laudes}
+\office{DoL}
+\office{F2L}
+\office{F3L}
+\office{F4L}
+\office{F5L}
+\office{F6L}
+\office{SaL}
+\addcontentsline{toc}{chapter}{Dimanche à tierce}
+\office{F2T}
+\office{F2S}
+\office{F2N}
+\addcontentsline{toc}{chapter}{Dimanche aux Vêpres}
+\office{F2V}
+\office{SaV}
+
+\end{document}

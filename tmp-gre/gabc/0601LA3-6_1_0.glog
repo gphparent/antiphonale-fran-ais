@@ -1,0 +1,4 @@
+error:unrecognized character: "(" in definition part
+error:unrecognized character: ")" in definition part
+error:unrecognized character: " " in definition part
+error:syntax error

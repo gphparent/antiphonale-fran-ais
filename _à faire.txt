@@ -1,0 +1,5 @@
+- les titres doivent rester collés avec la partition ou le texte qui suit;
+- idéalement, les couplets de versets devraient rester en bloc et ne pas subir de séparations automatiques;
+- Revoir le cantique des trois enfants pour s'assurer qu'il est propre à la mémorisation;
+- Vérifier la note à la page 27 de l'antiphonale monasticum;
+- Ajouter une lettrine au début des psaumes et cantiques.

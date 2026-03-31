@@ -1,0 +1,7 @@
+\xpg@aux {variant=french, frenchitemlabels=false}{french}
+\contentsline {part}{Ordinaire de l'office divin}{2}{section*.1}%
+\contentsline {chapter}{Durant la semaine à Prime}{2}{section*.2}%
+\contentsline {chapter}{Dimanche aux Laudes}{32}{section*.50}%
+\contentsline {chapter}{Dimanche à tierce}{98}{section*.206}%
+\contentsline {chapter}{Dimanche aux Vêpres}{110}{section*.238}%
+\contentsline {chapter}{Indices}{119}{section*.261}%

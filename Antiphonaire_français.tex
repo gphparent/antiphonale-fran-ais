@@ -1,0 +1,24 @@
+% !TEX program = LuaLaTeX+se
+% !TEX encoding = UTF-8
+
+\documentclass[11pt, twoside, french]{book}
+
+\input{common_headers}
+
+
+\begin{document}
+\customsubfile{af01_prologue}
+\customsubfile{af03_ordinaire}
+\newpage
+\addcontentsline{toc}{chapter}{Indices}
+\cprintindex{H}{Index des hymnes}
+\cprintindex{A}{Index des antiennes}
+\cprintindex{R}{Index des répons}
+\cprintindex{P}{Index des psaumes et cantiques}
+\cprintindex{T}{Index Tonorum communorum}
+\cprintindex{F}{Index des fêtes}
+\renewcommand\contentsname{Index général}
+\tableofcontents
+\thispagestyle{empty}
+
+\end{document} 
